@@ -4,13 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0d9488">
+<meta name="description" content="100 chef-class recipes with mind maps, quizzes and exam practice. English and Roman Urdu. Recipes taught by Sir Qadeer and Mam Sadia.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Recipe Lab by MR PRO">
+<meta property="og:description" content="100 chef-class recipes in English and Roman Urdu. Recipes taught by Sir Qadeer and Mam Sadia.">
+<meta property="og:url" content="https://basitali29.github.io/My-site/">
+<meta property="og:image" content="https://basitali29.github.io/My-site/icons/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Recipe Lab">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="format-detection" content="telephone=no">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230d9488'/%3E%3Ctext x='50' y='66' font-size='56' text-anchor='middle'%3E%F0%9F%8D%B3%3C/text%3E%3C/svg%3E">
-<title>Recipe Lab by MR PRO - 100 Recipes</title>
+<title>Recipe Lab by MR PRO</title>
 <style>
 :root{--bg:#f4f7f6;--bg2:#e6f4f1;--card:#fff;--glass:rgba(255,255,255,.78);--ink:#14262b;--mut:#5b6f74;--line:rgba(20,38,43,.12);--teal:#0d9488;--teal2:#14b8a6;--pink:#ec4899;--amber:#f59e0b;--purple:#8b5cf6;--red:#dc2626;--green:#16a34a;--sh:0 8px 24px rgba(13,60,60,.12);--sh2:0 14px 38px rgba(13,60,60,.2);--r:18px;--nav:64px;--okbg:#dcfce7;--badbg:#fee2e2;--tipbg:#ecfeff;--mkbg:#fff7ed;--fixbg:#faf5ff}
 html[data-theme=dark]{--bg:#0d1719;--bg2:#12282a;--card:#16282b;--glass:rgba(24,44,48,.78);--ink:#e8f3f2;--mut:#93aaad;--line:rgba(232,243,242,.14);--sh:0 8px 24px rgba(0,0,0,.4);--sh2:0 14px 38px rgba(0,0,0,.55);--okbg:#12391f;--badbg:#431616;--tipbg:#0f3238;--mkbg:#3a2410;--fixbg:#2a1f45}
@@ -1763,7 +1774,7 @@ RL.renderTop=function(){
 RL.render=function(){
   RL.renderTop();
   var f=RL.view[RL.UI.view]||RL.view.home;
-  RL.$("app").innerHTML='<div class="view">'+f()+'<div class="brandfoot">'+RL.T("tag")+' · <span class="mrpro">MR PRO ⚡</span><br><small>Recipes taught by Sir Qadeer &amp; Mam Sadia</small></div></div>';
+  RL.$("app").innerHTML='<div class="view">'+f()+'<div class="brandfoot">'+RL.T("tag")+' · <span class="mrpro">MR PRO ⚡</span><br><small>Recipes taught by Sir Qadeer &amp; Mam Sadia · v3.0</small></div></div>';
   if(RL.after[RL.UI.view])RL.after[RL.UI.view]();
 };
 RL.go=function(v){
@@ -3105,13 +3116,13 @@ var add={
   have_p:"Type the ingredients you have, separated by commas (for example: egg, flour, butter).",have_ph:"egg, flour, butter, milk",have_none:"Type at least one ingredient.",have_nomatch:"No recipe matches yet.",have_miss:"Missing",have_all:"You have everything",
   cmp_p:"Pick two recipes to compare side by side.",cmp_ing:"Ingredient",cmp_row_g:"Group",cmp_row_lv:"Level",cmp_row_o:"Oven",cmp_row_y:"Yield",cmp_row_t:"Time",cmp_row_s:"Steps",
   chk_p:"These amounts or details from the notebook are unclear. Ask the teacher and note the answer in the recipe notes.",chk_none:"Nothing to confirm.",chk_q:"Sir Qadeer (bakery)",chk_m:"Mam Sadia (savoury)",
-  weak_t:"Your weak areas",weak_p:"Based on your exam answers and the steps you marked Forgot. Practise these first.",weak_steps:"Recipes with steps you forgot",weak_go:"Practise"},
+  weak_t:"Your weak areas",weak_p:"Based on your exam answers and the steps you marked Forgot. Practise these first.",weak_steps:"Recipes with steps you forgot",weak_go:"Practise",inst_btn:"Install Recipe Lab on this phone",inst_ios:"On iPhone: tap Share, then Add to Home Screen."},
  ur:{mm_step:"Step",mm_one:"Aik waqt mein aik step",mm_flow:"Flow dekhein",mm_all_ings:"saari cheezein",mm_star:"Exam ke liye zaroori",mm_soft:"Kati hui lakeer wali cheezein: notebook mein sahi jagah nahi likhi, is liye sab se munasib jagah dikhai gayi hai.",mm_knew:"Yaad tha",mm_forgot:"Bhool gaya",
   bt_have:"Kya ban sakta hai?",bt_cmp:"Muqabla",bt_chk:"Teacher se confirm",
   have_p:"Jo cheezein aap ke paas hain wo comma laga kar likhein (misal: egg, flour, butter).",have_ph:"egg, flour, butter, milk",have_none:"Kam az kam aik cheez likhein.",have_nomatch:"Abhi koi recipe match nahi hui.",have_miss:"Kam hai",have_all:"Aap ke paas sab kuch hai",
   cmp_p:"Do recipes chunein aur saath saath dekhein.",cmp_ing:"Cheez",cmp_row_g:"Group",cmp_row_lv:"Level",cmp_row_o:"Oven",cmp_row_y:"Miqdar",cmp_row_t:"Waqt",cmp_row_s:"Steps",
   chk_p:"Notebook ki ye miqdar ya baatein saaf nahi hain. Teacher se poochein aur jawab recipe ke notes mein likh lein.",chk_none:"Confirm karne ko kuch nahi.",chk_q:"Sir Qadeer (bakery)",chk_m:"Mam Sadia (savoury)",
-  weak_t:"Aap ke kamzor hissay",weak_p:"Exam ke jawabon aur 'Bhool gaya' wale steps ki buniyad par. Pehle inhein practise karein.",weak_steps:"Wo recipes jinke steps bhool gaye",weak_go:"Practise"}
+  weak_t:"Aap ke kamzor hissay",weak_p:"Exam ke jawabon aur 'Bhool gaya' wale steps ki buniyad par. Pehle inhein practise karein.",weak_steps:"Wo recipes jinke steps bhool gaye",weak_go:"Practise",inst_btn:"Is phone par Recipe Lab install karein",inst_ios:"iPhone par: Share dabayein, phir Add to Home Screen."}
 };
 ["en","ur"].forEach(function(l){for(var k in add[l])window.STR[l][k]=add[l][k];});
 function cl(n){return String(n).replace(/\s*\(.*?\)\s*/g," ").replace(/\s+/g," ").trim();}
@@ -3201,6 +3212,32 @@ RL.weakHtml=function(){
   if(wr.length)h+="<h4>"+T("weak_steps")+'</h4><div class="chips2">'+wr.slice(0,12).map(function(x){return '<button class="mini" data-act="open" data-id="'+x[0].id+'">'+x[0].e+" "+esc(x[0].n)+" ("+x[1]+")</button>";}).join("")+"</div>";
   return h+"</div>";
 };
+
+/* ---- install as app (needs https hosting) + offline service worker ---- */
+var deferred=null,hide=false;
+try{hide=localStorage.getItem("rl_hide_install")==="1";}catch(e){}
+window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();deferred=e;try{RL.render();}catch(x){}});
+window.addEventListener("appinstalled",function(){deferred=null;hide=true;try{RL.render();}catch(x){}});
+function standalone(){return (window.matchMedia&&window.matchMedia("(display-mode: standalone)").matches)||window.navigator.standalone===true;}
+function isIOS(){return /iphone|ipad|ipod/i.test(navigator.userAgent||"");}
+var baseRender=RL.render;
+RL.render=function(){
+  baseRender.apply(RL,arguments);
+  if(hide||standalone()||location.protocol==="file:")return;
+  var app=document.getElementById("app");if(!app||document.getElementById("installbar"))return;
+  var msg=null;
+  if(deferred)msg='<button class="btn" data-act="install">📲 '+T("inst_btn")+"</button>";
+  else if(isIOS())msg="<span>"+T("inst_ios")+"</span>";
+  if(!msg)return;
+  var d=document.createElement("div");d.id="installbar";d.className="installbar glass";
+  d.innerHTML=msg+'<button class="mini" data-act="install-x" aria-label="close">✕</button>';
+  app.insertBefore(d,app.firstChild);
+};
+RL.act.install=function(){if(!deferred)return;deferred.prompt();if(deferred.userChoice)deferred.userChoice.then(function(){deferred=null;RL.render();});};
+RL.act["install-x"]=function(){hide=true;try{localStorage.setItem("rl_hide_install","1");}catch(e){}var b=document.getElementById("installbar");if(b&&b.parentNode)b.parentNode.removeChild(b);};
+if("serviceWorker" in navigator&&/^https?:$/.test(location.protocol)){
+  window.addEventListener("load",function(){try{navigator.serviceWorker.register("sw.js");}catch(e){}});
+}
 })();
 </script>
 <script>/* Recipe Lab 2 - start */
